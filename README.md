@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hey! I’m Vishal 👋<br><br>I’m currently heads-down building a web application and spending an unhealthy amount of time writing code.<br><br>Over the last few months, I’ve gone deep into AI engineering, especially agentic AI — from orchestration and evaluation to deployment and scaling. I care a lot about systems that actually work, not just theory.<br><br>This repo is my playground: experiments, side projects, prototypes, and things I break while learning.
+Hey! I’m Vishal 👋<br><br>I’m currently spending an unhealthy amount of time writing code.<br><br>Over the last few months, I’ve gone deep into AI engineering, especially agentic AI — from orchestration and evaluation to deployment and scaling. I care a lot about systems that actually work, not just theory.<br><br>This repo is my playground: experiments, side projects, prototypes, and things I break while learning.
 
 
 ## 🌐 Socials:
